@@ -1,0 +1,12 @@
+{
+  "name": "skillverdict",
+  "description": "The free SkillVerdict lookup skill: independent verdicts on agent skills, checked before you install.",
+  "owner": { "name": "SkillVerdict" },
+  "plugins": [
+    {
+      "name": "skillverdict",
+      "source": "./",
+      "description": "Looks up the independent SkillVerdict verdict for a Claude Code or agent skill before you install it."
+    }
+  ]
+}
