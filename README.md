@@ -40,7 +40,7 @@ Wrote a skill that is not in the catalog? See https://skillverdict.vercel.app/fo
 
 ## The copy in claude-directory
 
-[claude-directory](claude-directory) is the same plugin for Claude's plugin directory, without the pre-approved tool and without the link for skill authors, and with its own README and listing fields. When `skills/skillverdict/SKILL.md` or the version in `.claude-plugin/plugin.json` changes, change that copy too.
+[claude-directory](claude-directory) is the same plugin, listed there as "Skill Check by SkillVerdict" for Claude's plugin directory, without the pre-approved tool and without the link for skill authors, and with its own README and listing fields. When `skills/skillverdict/SKILL.md` or the version in `.claude-plugin/plugin.json` changes, change that copy too.
 
 ## License
 
