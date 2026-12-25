@@ -38,6 +38,10 @@ The catalog is open: [verdicts.json](https://skillverdict.vercel.app/verdicts.js
 
 Wrote a skill that is not in the catalog? See https://skillverdict.vercel.app/for-skill-authors.html
 
+## The copy in claude-directory
+
+[claude-directory](claude-directory) is the same plugin for Claude's plugin directory, without the pre-approved tool and without the link for skill authors, and with its own README and listing fields. When `skills/skillverdict/SKILL.md` or the version in `.claude-plugin/plugin.json` changes, change that copy too.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).

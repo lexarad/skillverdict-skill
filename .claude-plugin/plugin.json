@@ -1,7 +1,7 @@
 {
   "name": "skillverdict",
   "description": "Looks up the independent SkillVerdict verdict for a Claude Code or agent skill before you install it.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "SkillVerdict"
   },

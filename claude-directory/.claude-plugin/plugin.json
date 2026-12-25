@@ -1,0 +1,16 @@
+{
+  "name": "skillverdict",
+  "displayName": "SkillVerdict",
+  "description": "Looks up the independent SkillVerdict verdict for a Claude Code or agent skill before you install it.",
+  "version": "1.0.1",
+  "author": {
+    "name": "SkillVerdict"
+  },
+  "homepage": "https://skillverdict.vercel.app/claude-code-skill.html",
+  "repository": "https://github.com/lexarad/skillverdict-skill",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/lexarad/skillverdict-skill/tree/main/claude-directory",
+  "supportUrl": "https://github.com/lexarad/skillverdict-skill/issues",
+  "privacyPolicyUrl": "https://skillverdict.vercel.app/privacy.html"
+}
