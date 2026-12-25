@@ -1,4 +1,4 @@
-# SkillVerdict
+# Skill Check by SkillVerdict
 
 Before you install a third-party agent skill, ask Claude about it. Claude checks whether [SkillVerdict](https://skillverdict.vercel.app/) has reviewed it and tells you the verdict (Install, Install with caution, Skip or Redistributed copy), the date it was verified and a link to the full page, with its cons and sources.
 
