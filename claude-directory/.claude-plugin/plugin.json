@@ -1,6 +1,6 @@
 {
   "name": "skill-check-before-install",
-  "displayName": "SkillVerdict",
+  "displayName": "Skill Check by SkillVerdict",
   "description": "Looks up the independent SkillVerdict verdict for a Claude Code or agent skill before you install it.",
   "version": "1.0.1",
   "author": {
